@@ -1,0 +1,4 @@
+loguru
+requests
+urllib3
+telethon
